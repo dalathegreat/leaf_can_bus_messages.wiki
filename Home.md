@@ -1,8 +1,6 @@
-Welcome to the leaf_can_bus_messages wiki! This wiki page contains information on each control unit in the Nissan LEAF, along with active CAN request info
+Welcome to the Nissan LEAF CAN BUS messages wiki! This wiki page contains information on each control unit in the Nissan LEAF, along with active CAN request info
 
-## Active CAN polling
-
-Nissan Leaf Control Unit IDs
+## Nissan Leaf Control Unit IDs
 
 | ECU ID                        | Query ID | Response |
 |-------------------------------|----------|----------|

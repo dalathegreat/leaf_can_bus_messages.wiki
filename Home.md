@@ -2,7 +2,7 @@ Welcome to the Nissan LEAF CAN BUS messages wiki! This wiki page contains inform
 
 ## Nissan Leaf Control Unit IDs
 
-| ECU ID                        | Query ID | Response |
+| Module ID                        | Query ID | Response |
 |-------------------------------|----------|----------|
 | [Vehicle Control Module (VCM)](https://github.com/dalathegreat/leaf_can_bus_messages/wiki/Vehicle-Control-Module-(VCM))  | 0x797    | 0x79A    |
 | Body Control Module (BCM)     | 0x743    | 0x763    |

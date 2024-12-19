@@ -20,3 +20,22 @@ The Li-ion battery controller accepts the multi-message query only. In fact, the
 0x7BB 25 44 B5 00 11 0B B8 80
 0x7BB 26 00 01 FF FF FB 62 FF
 0x7BB 27 FF FC AA 01 AD FF FF
+```
+## Group 84
+
+Battery Serial
+
+- **Query**:  
+`0x79B 02 21 84 00 00 00 00 00`
+- **Answer**:  
+`0x7BB 10 16 61 84 32 33 30 55`
+- **Query (sent on 0x10 reply)**:  
+`0x79B 30 00 00 00 00 00 00 00`
+- **Answer**:
+
+```0x7BB 21 4B 31 31 39 32 45 30
+0x7BB 22 30 31 34 38 32 20 A0
+0x7BB 23 00 00 00 00 00 00 00
+```
+
+Formula: (554b313139324530303134383220a0).decode(’utf-8’)

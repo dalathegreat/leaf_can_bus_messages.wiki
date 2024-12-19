@@ -5,13 +5,14 @@ The Li-ion battery controller accepts the multi-message query only. In fact, the
 ## Group 1
 
 - **Query**:  
-0x79B 02 21 01 00 00 00 00 00
+`0x79B 02 21 01 00 00 00 00 00`
 - **Answer**:  
-0x7BB 10 35 61 01 FF FF FC 18
+`0x7BB 10 35 61 01 FF FF FC 18`
 - **Query (sent on 0x10 reply)**:  
-0x79B 30 00 00 00 00 00 00 00
+`0x79B 30 00 00 00 00 00 00 00`
 - **Answer**:
-0x7BB 10 35 61 01 FF FF FC 18
+
+```0x7BB 10 35 61 01 FF FF FC 18
 0x7BB 21 02 AF FF FF FB 62 FF
 0x7BB 22 FF F0 DD 0B 1C 30 D4
 0x7BB 23 95 1D 33 06 03 95 00

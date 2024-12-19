@@ -13,3 +13,5 @@ Nissan Leaf Control Unit IDs
 | Traction Motor Inverter (INV/MC) | 0x784  | 0x78C    |
 | Meter                         | 0x745    | 0x765    |
 | HVAC                          | 0x744    | 0x764    |
+
+## Vehicle Control Module (VCM)

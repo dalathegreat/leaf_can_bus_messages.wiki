@@ -10,5 +10,5 @@ Welcome to the Nissan LEAF CAN BUS messages wiki! This wiki page contains inform
 | Li-ion Battery Controller (LBC) | 0x79B   | 0x7BB    |
 | Traction Motor Inverter (INV/MC) | 0x784  | 0x78C    |
 | Meter                         | 0x745    | 0x765    |
-| HVAC                          | 0x744    | 0x764    |
+| [Heating Ventilation AirConditioning (HVAC)](https://github.com/dalathegreat/leaf_can_bus_messages/wiki/Heating,-Ventilation-and-AirConditioning-(HVAC))                         | 0x744    | 0x764    |
 
